@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237/c9aa4379d3e6449e847da1a1582efa12/artifacts
+end_time: 1764487679867
+entry_point_name: ''
+experiment_id: '331343235688377237'
+lifecycle_stage: active
+run_id: c9aa4379d3e6449e847da1a1582efa12
+run_name: rumbling-sloth-624
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764487679793
+status: 3
+tags: []
+user_id: Ghufran

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237/9c37a627cb374639b4bbc4c7cdf6d943/artifacts
+end_time: 1764487679937
+entry_point_name: ''
+experiment_id: '331343235688377237'
+lifecycle_stage: active
+run_id: 9c37a627cb374639b4bbc4c7cdf6d943
+run_name: debonair-grouse-143
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764487679875
+status: 3
+tags: []
+user_id: Ghufran

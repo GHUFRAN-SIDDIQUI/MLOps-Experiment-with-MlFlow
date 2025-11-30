@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237
+creation_time: 1764487671974
+experiment_id: '331343235688377237'
+last_update_time: 1764487671974
+lifecycle_stage: active
+name: breast-cancer-rf-hp

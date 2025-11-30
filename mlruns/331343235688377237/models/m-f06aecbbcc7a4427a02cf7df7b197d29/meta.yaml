@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237/models/m-f06aecbbcc7a4427a02cf7df7b197d29/artifacts
+creation_timestamp: 1764487680352
+experiment_id: '331343235688377237'
+last_updated_timestamp: 1764487686267
+model_id: m-f06aecbbcc7a4427a02cf7df7b197d29
+model_type: null
+name: random_forest
+source_run_id: 40afe383cc164052ba2c9a7d926bd557
+status: 2
+status_message: null

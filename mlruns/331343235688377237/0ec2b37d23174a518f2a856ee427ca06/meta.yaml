@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237/0ec2b37d23174a518f2a856ee427ca06/artifacts
+end_time: 1764487680001
+entry_point_name: ''
+experiment_id: '331343235688377237'
+lifecycle_stage: active
+run_id: 0ec2b37d23174a518f2a856ee427ca06
+run_name: loud-asp-586
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764487679945
+status: 3
+tags: []
+user_id: Ghufran

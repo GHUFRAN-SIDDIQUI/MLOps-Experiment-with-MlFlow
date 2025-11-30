@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Ghufran/Desktop/MLoPS/MLOps-Experiment-with-MlFlow/mlruns/331343235688377237/021b94f065fc4f7887b97ac753ace086/artifacts
+end_time: 1764487679564
+entry_point_name: ''
+experiment_id: '331343235688377237'
+lifecycle_stage: active
+run_id: 021b94f065fc4f7887b97ac753ace086
+run_name: polite-zebra-956
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764487679505
+status: 3
+tags: []
+user_id: Ghufran
