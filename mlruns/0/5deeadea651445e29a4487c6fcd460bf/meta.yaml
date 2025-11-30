@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/5deeadea651445e29a4487c6fcd460bf/artifacts
+end_time: 1764479294109
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5deeadea651445e29a4487c6fcd460bf
+run_name: selective-ram-761
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764479294039
+status: 3
+tags: []
+user_id: Ghufran

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/26c90fc578c44d9e92cc72e6a0dc3b61/artifacts
+deleted_time: 1764483533365
+end_time: 1764483523578
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: deleted
+run_id: 26c90fc578c44d9e92cc72e6a0dc3b61
+run_name: shivering-roo-851
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764483500423
+status: 4
+tags: []
+user_id: Ghufran

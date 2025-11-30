@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/0e270bded40647a5b62571b84a98ba0f/artifacts
+end_time: 1764478218717
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0e270bded40647a5b62571b84a98ba0f
+run_name: receptive-stoat-730
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764478218586
+status: 3
+tags: []
+user_id: Ghufran

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/2793bb31d5b243ee9b17f71ae5b9299d/artifacts
+end_time: 1764480149352
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2793bb31d5b243ee9b17f71ae5b9299d
+run_name: chill-penguin-832
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764480148779
+status: 3
+tags: []
+user_id: Ghufran

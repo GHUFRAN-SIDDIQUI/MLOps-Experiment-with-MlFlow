@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/dfbe165b267c41eb859b5fa6b6431044/artifacts
+deleted_time: 1764483529294
+end_time: 1764483360983
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: deleted
+run_id: dfbe165b267c41eb859b5fa6b6431044
+run_name: rare-shrimp-318
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764483360502
+status: 4
+tags: []
+user_id: Ghufran

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/de132434fc044c58b3d01649c654f7c0/artifacts
+deleted_time: 1764483903648
+end_time: 1764483594456
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: deleted
+run_id: de132434fc044c58b3d01649c654f7c0
+run_name: traveling-hen-738
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764483593925
+status: 4
+tags: []
+user_id: Ghufran

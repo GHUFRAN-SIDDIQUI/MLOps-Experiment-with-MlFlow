@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/fb89733b3aeb4b82b25e5b0480c6534a/artifacts
+deleted_time: 1764483523073
+end_time: 1764483485299
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: deleted
+run_id: fb89733b3aeb4b82b25e5b0480c6534a
+run_name: exultant-sheep-823
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764483484849
+status: 4
+tags: []
+user_id: Ghufran

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/d4d9f0f5c4874a9285bacb3420a343a8/artifacts
+end_time: 1764486904367
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: active
+run_id: d4d9f0f5c4874a9285bacb3420a343a8
+run_name: salty-wasp-220
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764486895708
+status: 3
+tags: []
+user_id: Ghufran

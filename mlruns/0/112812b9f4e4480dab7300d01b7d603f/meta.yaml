@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/112812b9f4e4480dab7300d01b7d603f/artifacts
+deleted_time: 1764480309244
+end_time: 1764479938224
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 112812b9f4e4480dab7300d01b7d603f
+run_name: awesome-fish-147
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764479935785
+status: 4
+tags: []
+user_id: Ghufran

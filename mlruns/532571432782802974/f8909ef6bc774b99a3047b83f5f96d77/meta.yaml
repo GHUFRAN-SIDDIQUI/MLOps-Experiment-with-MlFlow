@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/532571432782802974/f8909ef6bc774b99a3047b83f5f96d77/artifacts
+end_time: 1764483773016
+entry_point_name: ''
+experiment_id: '532571432782802974'
+lifecycle_stage: active
+run_id: f8909ef6bc774b99a3047b83f5f96d77
+run_name: auspicious-stoat-764
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764483743938
+status: 3
+tags: []
+user_id: Ghufran

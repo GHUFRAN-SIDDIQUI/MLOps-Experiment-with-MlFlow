@@ -1,0 +1,8 @@
+artifact_location: mlflow-artifacts:/472245608157487590
+creation_time: 1764481026177
+experiment_id: '472245608157487590'
+last_update_time: 1764481043410
+lifecycle_stage: deleted
+name: MLOpd-Exp1
+tags:
+  mlflow.experimentKind: custom_model_development
